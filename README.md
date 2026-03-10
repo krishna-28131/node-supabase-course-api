@@ -2,6 +2,9 @@
 
 A simple REST API built with Express and Supabase to view courses and enroll students.
 
+## Links
+- **GitHub Repository**: [https://github.com/krishna-28131/node-supabase-course-api](https://github.com/krishna-28131/node-supabase-course-api)
+
 ## Prerequisites
 - Node.js installed
 - A Supabase project
